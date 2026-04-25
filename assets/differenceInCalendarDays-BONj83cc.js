@@ -1,0 +1,1 @@
+import{t as m,n as D,g as r,i as d}from"./ar-DHOesBWL.js";function i(a,e){const t=m(a,e?.in);return t.setHours(0,0,0,0),t}function y(a,e,t){const[o,l]=D(t?.in,a,e),n=i(o),s=i(l),c=+n-r(n),f=+s-r(s);return Math.round((c-f)/d)}export{y as d,i as s};
